@@ -1,27 +1,20 @@
-# Hello Codex Repo
+# Storm Royale (Fortnite-Inspired Prototype)
 
-This is a very simple starter repository you can upload to GitHub and use with Codex.
+This project is now a browser-based battle royale prototype inspired by the feel of Fortnite-style gameplay.
 
-## What this is
-A repository is just a project folder for code.
+## Features
+- Top-down battle royale with 20 total combatants (you + bots).
+- A shrinking storm circle that damages players outside the safe zone.
+- Rarity-based loot drops with different weapon stats.
+- Building mechanic: place temporary walls using gathered materials.
+- Elimination feed and HUD with health, shield, ammo, and player count.
 
-This one contains a tiny website with three files:
-- `index.html`
-- `style.css`
-- `script.js`
+## Controls
+- `W A S D` — Move
+- `Mouse` — Aim
+- `Left Click` — Fire
+- `B` — Build wall (costs materials)
+- `1 / 2` — Switch weapon slot
 
-## What to ask Codex
-Once this is on GitHub and visible in Codex, try prompts like:
-- Make this landing page look nicer.
-- Add a contact form.
-- Turn this into a to-do list app.
-- Add a dark mode toggle.
-- Explain what each file does in plain English.
-
-## How to run it
-Open `index.html` in a web browser.
-
-## Files
-- `index.html` = page structure
-- `style.css` = design
-- `script.js` = button behavior
+## How to run
+Open `index.html` in a browser and click **Drop In**.
