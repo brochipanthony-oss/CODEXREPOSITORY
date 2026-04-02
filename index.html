@@ -3,16 +3,45 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello Codex</title>
+  <title>Storm Royale</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="container">
-    <h1>Hello, Codex</h1>
-    <p>This is a tiny starter project you can use to test Codex.</p>
-    <button id="magicButton">Click me</button>
-    <p id="message"></p>
+  <main class="app-shell">
+    <header class="topbar">
+      <div>
+        <h1>Storm Royale</h1>
+        <p class="subtitle">A browser battle-royale prototype inspired by Fortnite-style mechanics.</p>
+      </div>
+      <div class="controls">
+        <button id="startButton">Drop In</button>
+        <button id="restartButton" disabled>Restart</button>
+      </div>
+    </header>
+
+    <section class="game-wrap">
+      <canvas id="gameCanvas" width="1000" height="620" aria-label="Storm Royale Game"></canvas>
+      <aside class="panel">
+        <h2>How to play</h2>
+        <ul>
+          <li><strong>Move:</strong> WASD</li>
+          <li><strong>Aim:</strong> Mouse</li>
+          <li><strong>Shoot:</strong> Left click</li>
+          <li><strong>Build wall:</strong> B (uses materials)</li>
+          <li><strong>Swap weapon:</strong> 1 / 2</li>
+        </ul>
+        <div id="feed" class="feed"></div>
+      </aside>
+    </section>
+
+    <section class="legend">
+      <span><i class="swatch common"></i> Common</span>
+      <span><i class="swatch rare"></i> Rare</span>
+      <span><i class="swatch epic"></i> Epic</span>
+      <span><i class="swatch mythic"></i> Mythic</span>
+    </section>
   </main>
+
   <script src="script.js"></script>
 </body>
 </html>
